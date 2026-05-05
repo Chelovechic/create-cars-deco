@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "copycats:copycat_door"
+  },
+  "result": "cars_deco:car_door"
+}

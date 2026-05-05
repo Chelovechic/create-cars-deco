@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "cars_deco:hatch",
+    "cars_deco:car_door",
+    "cars_deco:hood_base",
+    "cars_deco:hood"
+  ]
+}

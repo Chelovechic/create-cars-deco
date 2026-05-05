@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "copycats:copycat_trapdoor"
+  },
+  "result": "cars_deco:hood"
+}
